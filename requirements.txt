@@ -5,3 +5,4 @@ protobuf>=7.35.1,<8
 protobuf-decoder
 uvloop==0.21.0; sys_platform != "win32"
 requests
+google-play-scraper
